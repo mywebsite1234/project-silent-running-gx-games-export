@@ -1,0 +1,11 @@
+{ "manifestFiles" : [ "runner.data",
+"runner.js",
+"runner.wasm",
+"audio-worklet.js",
+"game.unx",
+"game_design_background.mp4" ], "manifestFilesMD5" : [ "cc0eb070a1c57844e01fea5d99d99d5f",
+"7eb285d8ddb936cebc7b03e69bf13d75",
+"6344cea96b6757c3753745b7ebf72d7d",
+"e8f1e8db8cf996f8715a6f2164c2e44e",
+"44a21fb6936f35f868907ea418c5ddb1",
+"facc8ed51fb4e4e5ec23a6ff7f6385e7" ], "mainJS" : "runner.js", "unx": "game.unx", "index": "index.html", "runner": {"version": "2026.0.0.23", "yyc": false}}
